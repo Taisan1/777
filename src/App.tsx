@@ -13,6 +13,7 @@ import { Calendar } from './components/calendar/Calendar';
 import { Script } from './components/script/Script';
 import { Reports } from './components/reports/Reports';
 import { ProjectDetail } from './components/projects/ProjectDetail';
+import { MiniMessenger } from './components/messenger/MiniMessenger';
 
 function AppContent() {
   const { isAuthenticated, loading } = useAuth();
@@ -81,6 +82,7 @@ function AppContent() {
         <main className="flex-1 overflow-auto">
           {renderContent()}
         </main>
+        <MiniMessenger />
       </div>
     </div>
   );
